@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>作品 | 个人作品展示</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo"><a href="index.html"><i class="fas fa-code"></i> MyPortfolio</a></div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">首页</a></li>
+                    <li><a href="works.html" class="nav-link active">作品</a></li>
+                    <li><a href="about.html" class="nav-link">关于我</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="works-header">
+            <div class="container">
+                <h1>我的作品集</h1>
+                <p>精选项目，涵盖 Web 开发、设计等方向</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">所有项目 <span class="title-line"></span></h2>
+                <p class="section-subtitle">点击卡片查看详情</p>
+                <div class="works-grid">
+                    <!-- 卡片1-6 (展示更多) -->
+                    <article class="work-card" data-id="1">
+                        <div class="card-image"><img src="https://picsum.photos/seed/work1/400/300" alt="项目" /></div>
+                        <div class="card-body">
+                            <h3 class="card-title">智慧校园管理系统</h3>
+                            <p class="card-desc">Vue3 + Element Plus 后台管理</p>
+                            <span class="card-tag">Vue</span>
+                        </div>
+                    </article>
+                    <article class="work-card" data-id="2">
+                        <div class="card-image"><img src="https://picsum.photos/seed/work2/400/300" alt="项目" /></div>
+                        <div class="card-body">
+                            <h3 class="card-title">个人博客主题</h3>
+                            <p class="card-desc">极简响应式博客设计</p>
+                            <span class="card-tag">CSS</span>
+                        </div>
+                    </article>
+                    <article class="work-card" data-id="3">
+                        <div class="card-image"><img src="https://picsum.photos/seed/work3/400/300" alt="项目" /></div>
+                        <div class="card-body">
+                            <h3 class="card-title">天气可视化小工具</h3>
+                            <p class="card-desc">OpenWeather API 实时数据</p>
+                            <span class="card-tag">JavaScript</span>
+                        </div>
+                    </article>
+                    <article class="work-card" data-id="4">
+                        <div class="card-image"><img src="https://picsum.photos/seed/work4/400/300" alt="项目" /></div>
+                        <div class="card-body">
+                            <h3 class="card-title">电商促销页面</h3>
+                            <p class="card-desc">Flex 布局 + 交互动画</p>
+                            <span class="card-tag">CSS</span>
+                        </div>
+                    </article>
+                    <article class="work-card" data-id="5">
+                        <div class="card-image"><img src="https://picsum.photos/seed/work5/400/300" alt="项目" /></div>
+                        <div class="card-body">
+                            <h3 class="card-title">待办事项应用</h3>
+                            <p class="card-desc">原生 JS 增删改查</p>
+                            <span class="card-tag">JavaScript</span>
+                        </div>
+                    </article>
+                    <article class="work-card" data-id="6">
+                        <div class="card-image"><img src="https://picsum.photos/seed/work6/400/300" alt="项目" /></div>
+                        <div class="card-body">
+                            <h3 class="card-title">个人名片生成器</h3>
+                            <p class="card-desc">Canvas 绘图 + 下载功能</p>
+                            <span class="card-tag">HTML5</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">&copy; 2026 顾峰 · 用 ❤️ 和代码编织梦想</p>
+            <div class="footer-social">
+                <a href="mailto:201742076@qq.com" aria-label="邮箱" title="发邮件给我"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
